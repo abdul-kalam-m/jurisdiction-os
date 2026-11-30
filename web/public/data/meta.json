@@ -9,7 +9,7 @@
     "cost_usd": 0.0815
   },
   "scorecards": {
-    "updated_utc": "2026-11-23T20:55:01.490791+00:00",
+    "updated_utc": "2026-11-30T22:04:49.373020+00:00",
     "n_jurisdictions": 6,
     "classes_tracked": [
       "new-construction-res",
@@ -21,7 +21,7 @@
     ]
   },
   "delay_alerts": {
-    "updated_utc": "2026-11-23T20:55:07.729948+00:00",
+    "updated_utc": "2026-11-30T22:05:00.334843+00:00",
     "rule": {
       "window_90d_days": 90,
       "baseline_total_days": 365,
@@ -30,15 +30,15 @@
       "live_rule_cadence": "weekly (refresh.yml)",
       "backtest_sample_step_days": 14
     },
-    "total_backtest_points": 2361,
+    "total_backtest_points": 2369,
     "currently_alerting_count": 1,
-    "artifact_size_kb": 243.1
+    "artifact_size_kb": 243.9
   },
   "permit_etl": {
-    "updated_utc": "2026-11-23T20:55:00.150588+00:00",
+    "updated_utc": "2026-11-30T22:04:47.902597+00:00",
     "lookback_years": 4,
-    "cutoff_date": "2022-11-24T00:00:00",
-    "n_permits_total": 1209510,
+    "cutoff_date": "2022-12-01T00:00:00",
+    "n_permits_total": 1209972,
     "cities_refreshed_this_run": [
       "NYC",
       "CHICAGO",
