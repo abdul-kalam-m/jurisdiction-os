@@ -1,11 +1,11 @@
 {
   "signals": {
-    "updated_utc": "2026-11-17T18:27:59.118821+00:00",
+    "updated_utc": "2026-12-02T06:47:56.025597+00:00",
     "model": "gpt-4o-mini",
     "prompt_version": "v3-mechanical-vote-check",
-    "n_items": 122,
+    "n_items": 116,
     "n_municipalities": 3,
-    "n_validation_failures": 14,
+    "n_validation_failures": 20,
     "cost_usd": 0.0815
   },
   "scorecards": {
