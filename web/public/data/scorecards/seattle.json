@@ -1,91 +1,91 @@
 {
   "city": "SEATTLE",
-  "total_permits_in_window": 24299,
-  "overall_exclusion_rate": 0.1431,
+  "total_permits_in_window": 24289,
+  "overall_exclusion_rate": 0.143,
   "data_quality_flag": false,
   "classes": {
     "new-construction-res": {
       "coverage": "ok",
-      "n_permits": 4177,
+      "n_permits": 4185,
       "median_days": 207,
       "p25_days": 140,
-      "p75_days": 343,
+      "p75_days": 344,
       "annual_volume": {
-        "2022": 47,
+        "2022": 35,
         "2023": 1004,
         "2024": 950,
         "2025": 998,
-        "2026": 1178
+        "2026": 1198
       },
-      "trend_slope_per_year": 225.6,
+      "trend_slope_per_year": 232.0,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "new-construction-com": {
       "coverage": "ok",
-      "n_permits": 153,
+      "n_permits": 151,
       "median_days": 252,
       "p25_days": 117,
       "p75_days": 431,
       "annual_volume": {
-        "2022": 9,
+        "2022": 7,
         "2023": 36,
         "2024": 31,
         "2025": 51,
         "2026": 26
       },
-      "trend_slope_per_year": 4.9,
+      "trend_slope_per_year": 5.3,
       "n_years": 5,
       "confidence_tier": "C"
     },
     "alteration-major": {
       "coverage": "ok",
-      "n_permits": 13525,
-      "median_days": 48,
+      "n_permits": 13526,
+      "median_days": 48.0,
       "p25_days": 7,
-      "p75_days": 112,
+      "p75_days": 111,
       "annual_volume": {
-        "2022": 250,
+        "2022": 179,
         "2023": 3390,
         "2024": 3310,
         "2025": 3512,
-        "2026": 3063
+        "2026": 3135
       },
-      "trend_slope_per_year": 574.8,
+      "trend_slope_per_year": 603.4,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "alteration-minor": {
       "coverage": "ok",
-      "n_permits": 592,
+      "n_permits": 590,
       "median_days": 34.0,
       "p25_days": 16,
       "p75_days": 61,
       "annual_volume": {
-        "2022": 11,
+        "2022": 7,
         "2023": 146,
         "2024": 150,
         "2025": 150,
-        "2026": 135
+        "2026": 137
       },
-      "trend_slope_per_year": 25.2,
+      "trend_slope_per_year": 26.4,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "demolition": {
       "coverage": "ok",
-      "n_permits": 1528,
+      "n_permits": 1520,
       "median_days": 90.0,
       "p25_days": 30,
-      "p75_days": 200,
+      "p75_days": 199,
       "annual_volume": {
-        "2022": 37,
+        "2022": 26,
         "2023": 400,
         "2024": 363,
         "2025": 390,
-        "2026": 338
+        "2026": 341
       },
-      "trend_slope_per_year": 59.2,
+      "trend_slope_per_year": 62.0,
       "n_years": 5,
       "confidence_tier": "B"
     },

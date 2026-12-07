@@ -1,7 +1,7 @@
 {
   "city": "CHICAGO",
-  "total_permits_in_window": 131319,
-  "overall_exclusion_rate": 0.3381,
+  "total_permits_in_window": 131288,
+  "overall_exclusion_rate": 0.3362,
   "data_quality_flag": true,
   "classes": {
     "new-construction-res": {
@@ -12,42 +12,42 @@
     },
     "alteration-major": {
       "coverage": "ok",
-      "n_permits": 21588,
+      "n_permits": 21546,
       "median_days": 52.0,
-      "p25_days": 19,
+      "p25_days": 20,
       "p75_days": 113,
       "annual_volume": {
-        "2022": 276,
+        "2022": 184,
         "2023": 4670,
         "2024": 6164,
-        "2025": 5508,
-        "2026": 4970
+        "2025": 5487,
+        "2026": 5041
       },
-      "trend_slope_per_year": 1022.6,
+      "trend_slope_per_year": 1053.1,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "alteration-minor": {
       "coverage": "ok",
-      "n_permits": 50480,
+      "n_permits": 50676,
       "median_days": 7.0,
       "p25_days": 2,
       "p75_days": 15,
       "annual_volume": {
-        "2022": 471,
+        "2022": 365,
         "2023": 8410,
         "2024": 13504,
-        "2025": 14647,
-        "2026": 13448
+        "2025": 14664,
+        "2026": 13733
       },
-      "trend_slope_per_year": 3219.1,
+      "trend_slope_per_year": 3299.0,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "demolition": {
       "coverage": "ok",
-      "n_permits": 670,
-      "median_days": 68.0,
+      "n_permits": 685,
+      "median_days": 68,
       "p25_days": 46,
       "p75_days": 103,
       "annual_volume": {
@@ -55,26 +55,26 @@
         "2023": 62,
         "2024": 63,
         "2025": 30,
-        "2026": 511
+        "2026": 526
       },
-      "trend_slope_per_year": 98.2,
+      "trend_slope_per_year": 101.2,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "site/civil": {
       "coverage": "ok",
-      "n_permits": 9127,
-      "median_days": 30,
+      "n_permits": 9173,
+      "median_days": 31,
       "p25_days": 15,
-      "p75_days": 66,
+      "p75_days": 67,
       "annual_volume": {
-        "2022": 142,
+        "2022": 104,
         "2023": 2280,
         "2024": 2413,
         "2025": 2453,
-        "2026": 1839
+        "2026": 1923
       },
-      "trend_slope_per_year": 356.7,
+      "trend_slope_per_year": 381.1,
       "n_years": 5,
       "confidence_tier": "B"
     }
