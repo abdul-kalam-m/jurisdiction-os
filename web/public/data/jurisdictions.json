@@ -3,8 +3,8 @@
   "jurisdictions": {
     "nyc": {
       "city": "NYC",
-      "total_permits_in_window": 657682,
-      "overall_exclusion_rate": 0.1013,
+      "total_permits_in_window": 657926,
+      "overall_exclusion_rate": 0.1014,
       "data_quality_flag": false,
       "best_confidence_tier": "B",
       "classes_with_data": [
@@ -15,8 +15,8 @@
     },
     "chicago": {
       "city": "CHICAGO",
-      "total_permits_in_window": 131288,
-      "overall_exclusion_rate": 0.3362,
+      "total_permits_in_window": 131173,
+      "overall_exclusion_rate": 0.3342,
       "data_quality_flag": true,
       "best_confidence_tier": "B",
       "classes_with_data": [
@@ -28,7 +28,7 @@
     },
     "austin": {
       "city": "AUSTIN",
-      "total_permits_in_window": 47318,
+      "total_permits_in_window": 47286,
       "overall_exclusion_rate": 0.0834,
       "data_quality_flag": false,
       "best_confidence_tier": "B",
@@ -43,8 +43,8 @@
     },
     "san-francisco": {
       "city": "SAN FRANCISCO",
-      "total_permits_in_window": 93668,
-      "overall_exclusion_rate": 0.5446,
+      "total_permits_in_window": 93434,
+      "overall_exclusion_rate": 0.5439,
       "data_quality_flag": true,
       "best_confidence_tier": "B",
       "classes_with_data": [
@@ -58,7 +58,7 @@
     },
     "seattle": {
       "city": "SEATTLE",
-      "total_permits_in_window": 24289,
+      "total_permits_in_window": 24295,
       "overall_exclusion_rate": 0.143,
       "data_quality_flag": false,
       "best_confidence_tier": "B",
@@ -72,8 +72,8 @@
     },
     "los-angeles": {
       "city": "LOS ANGELES",
-      "total_permits_in_window": 256126,
-      "overall_exclusion_rate": 0.4965,
+      "total_permits_in_window": 255788,
+      "overall_exclusion_rate": 0.4971,
       "data_quality_flag": true,
       "best_confidence_tier": "B",
       "classes_with_data": [
