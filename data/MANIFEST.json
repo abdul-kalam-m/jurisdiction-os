@@ -1,38 +1,38 @@
 {
   "permits_seattle": {
     "source_url": "https://data.seattle.gov/resource/76t5-zqzr.json",
-    "retrieved_utc": "2026-12-15T06:08:35.014052+00:00",
+    "retrieved_utc": "2026-12-21T18:33:28.018656+00:00",
     "license_note": "Public open-data portal, city government",
-    "row_count": 24295
+    "row_count": 24312
   },
   "permits_nyc": {
     "source_url": "https://data.cityofnewyork.us/resource/rbx6-tga4.json",
-    "retrieved_utc": "2026-12-15T06:06:22.691504+00:00",
+    "retrieved_utc": "2026-12-21T18:33:01.580752+00:00",
     "license_note": "Public open-data portal, city government",
-    "row_count": 657926
+    "row_count": 659580
   },
   "permits_chicago": {
     "source_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json",
-    "retrieved_utc": "2026-12-15T06:07:30.688431+00:00",
+    "retrieved_utc": "2026-12-21T18:33:08.168500+00:00",
     "license_note": "Public open-data portal, city government",
-    "row_count": 131173
+    "row_count": 131196
   },
   "permits_austin": {
     "source_url": "https://data.austintexas.gov/resource/3syk-w9eu.json",
-    "retrieved_utc": "2026-12-15T06:07:34.356199+00:00",
+    "retrieved_utc": "2026-12-21T18:33:13.722128+00:00",
     "license_note": "Public open-data portal, city government",
-    "row_count": 47286
+    "row_count": 47367
   },
   "permits_san_francisco": {
     "source_url": "https://data.sfgov.org/resource/i98e-djp9.json",
-    "retrieved_utc": "2026-12-15T06:08:27.299044+00:00",
+    "retrieved_utc": "2026-12-21T18:33:21.386849+00:00",
     "license_note": "Public open-data portal, city government",
-    "row_count": 93434
+    "row_count": 93345
   },
   "permits_los_angeles": {
     "source_url": "https://data.lacity.org/resource/pi9x-tg5x.json",
-    "retrieved_utc": "2026-12-15T06:09:31.920582+00:00",
+    "retrieved_utc": "2026-12-21T18:34:08.236797+00:00",
     "license_note": "Public open-data portal, city government",
-    "row_count": 255788
+    "row_count": 256130
   }
 }

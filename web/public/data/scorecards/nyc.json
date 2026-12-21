@@ -1,57 +1,57 @@
 {
   "city": "NYC",
-  "total_permits_in_window": 657926,
-  "overall_exclusion_rate": 0.1014,
+  "total_permits_in_window": 659580,
+  "overall_exclusion_rate": 0.1012,
   "data_quality_flag": false,
   "classes": {
     "new-construction-res": {
       "coverage": "ok",
-      "n_permits": 69105,
-      "median_days": 187,
+      "n_permits": 69450,
+      "median_days": 187.0,
       "p25_days": 42,
       "p75_days": 461,
       "annual_volume": {
-        "2022": 286,
-        "2023": 13198,
-        "2024": 16420,
-        "2025": 17452,
-        "2026": 21749
+        "2022": 160,
+        "2023": 13214,
+        "2024": 16412,
+        "2025": 17471,
+        "2026": 22193
       },
-      "trend_slope_per_year": 4718.0,
+      "trend_slope_per_year": 4832.3,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "new-construction-com": {
       "coverage": "ok",
-      "n_permits": 11089,
-      "median_days": 293,
-      "p25_days": 84,
-      "p75_days": 576,
+      "n_permits": 11179,
+      "median_days": 298,
+      "p25_days": 85,
+      "p75_days": 579,
       "annual_volume": {
-        "2022": 56,
-        "2023": 2157,
-        "2024": 2981,
-        "2025": 2961,
-        "2026": 2934
+        "2022": 42,
+        "2023": 2160,
+        "2024": 2995,
+        "2025": 2965,
+        "2026": 3017
       },
-      "trend_slope_per_year": 656.0,
+      "trend_slope_per_year": 675.5,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "alteration-major": {
       "coverage": "ok",
-      "n_permits": 503199,
+      "n_permits": 504025,
       "median_days": 89,
       "p25_days": 12,
-      "p75_days": 411,
+      "p75_days": 412,
       "annual_volume": {
-        "2022": 3943,
-        "2023": 120831,
-        "2024": 125289,
-        "2025": 127823,
-        "2026": 125313
+        "2022": 2091,
+        "2023": 120764,
+        "2024": 125245,
+        "2025": 127787,
+        "2026": 128138
       },
-      "trend_slope_per_year": 24973.2,
+      "trend_slope_per_year": 25911.7,
       "n_years": 5,
       "confidence_tier": "B"
     },
