@@ -9,7 +9,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_07132026-1014",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -22,7 +22,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_07132026-1014",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -35,7 +35,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_07132026-1014",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -48,7 +48,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_07132026-1014",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -61,7 +61,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_07132026-1014",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -74,28 +74,15 @@
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_07132026-1014",
-    "confidence": 1.0,
-    "municipality": "WESTFIELD"
-  },
-  {
-    "meeting_date": "2026-07-07",
-    "board": "Planning Board",
-    "case_ref": "HOP-25-2",
-    "applicant_type": "corporation",
-    "project_desc": "Approval of a resolution for a project at 700 Madison Street.",
-    "use_type": "mixed-use",
-    "action": "approved",
-    "variances_mentioned": [],
-    "source_url": "https://hobokennj.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=2326",
     "confidence": 0.9,
-    "municipality": "HOBOKEN"
+    "municipality": "WESTFIELD"
   },
   {
     "meeting_date": "2026-07-07",
     "board": "Hoboken Planning Board",
     "case_ref": "HOP-26-3",
     "applicant_type": "corporation",
-    "project_desc": "Application for a minor site plan and expansion of a nonconforming structure for a restaurant, including a retractable roof system over the rooftop dining area and additional green roof space.",
+    "project_desc": "Application for a minor site plan and expansion of a nonconforming structure for a restaurant, including a retractable roof system over the rooftop dining area.",
     "use_type": "restaurant",
     "action": "approved",
     "variances_mentioned": [],
@@ -108,7 +95,7 @@
     "board": "Planning Board",
     "case_ref": null,
     "applicant_type": "corporation",
-    "project_desc": "Proposed rooftop dining area with a retractable louvered pergola system and green roof.",
+    "project_desc": "Proposed rooftop dining structure with retractable aluminum louvers and a green roof area.",
     "use_type": "restaurant",
     "action": "heard",
     "variances_mentioned": [],
@@ -121,7 +108,7 @@
     "board": "Planning Board",
     "case_ref": null,
     "applicant_type": "corporation",
-    "project_desc": "Proposal for a seasonal structure on the existing rooftop dining area, characterized as a pergola with a retractable roof and deployable windows.",
+    "project_desc": "Proposal for a seasonal structure on the existing rooftop dining area, including a retractable roof and deployable windows, to enhance outdoor dining experience during inclement weather.",
     "use_type": "restaurant",
     "action": "heard",
     "variances_mentioned": [
@@ -136,11 +123,12 @@
     "board": "Planning Board",
     "case_ref": null,
     "applicant_type": "corporation",
-    "project_desc": "Proposed construction of a rooftop structure with a green roof and sound attenuation wall.",
+    "project_desc": "Proposed construction of a structure with a green roof and sound attenuation wall, including a retractable pergola.",
     "use_type": "restaurant",
     "action": "heard",
     "variances_mentioned": [
-      "lot coverage"
+      "lot coverage",
+      "nonconforming structure"
     ],
     "source_url": "https://hobokennj.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=2326",
     "confidence": 0.9,
@@ -151,9 +139,22 @@
     "board": "Planning Board",
     "case_ref": null,
     "applicant_type": "corporation",
-    "project_desc": "Construction of a retractable roof structure with a green roof for a rooftop bar, aimed at improving stormwater management and providing sound attenuation.",
+    "project_desc": "Proposed structure with a green roof and sound attenuating wall to improve stormwater management and visual aesthetics.",
     "use_type": "restaurant",
     "action": "approved",
+    "variances_mentioned": [],
+    "source_url": "https://hobokennj.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=2326",
+    "confidence": 0.9,
+    "municipality": "HOBOKEN"
+  },
+  {
+    "meeting_date": "2026-07-07",
+    "board": "Planning Board",
+    "case_ref": "HOP-25-2",
+    "applicant_type": "corporation",
+    "project_desc": "Proposed development of a mixed-use building with retail on the ground floor and residential units above.",
+    "use_type": "mixed-use",
+    "action": "heard",
     "variances_mentioned": [],
     "source_url": "https://hobokennj.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=2326",
     "confidence": 0.9,
@@ -164,7 +165,7 @@
     "board": "Planning Board",
     "case_ref": "PB 26-005",
     "applicant_type": "LLC",
-    "project_desc": "A preliminary and final major site plan application to convert a mixed-use building into a fully business structure, removing residential units and expanding a dental practice.",
+    "project_desc": "A preliminary and final major site plan application to convert a mixed-use building into a fully business structure by removing residential units and expanding a dental practice.",
     "use_type": "office",
     "action": "approved",
     "variances_mentioned": [
@@ -230,7 +231,7 @@
     "action": "approved",
     "variances_mentioned": [
       "height variance",
-      "garage footprint variance"
+      "building footprint variance"
     ],
     "source_url": "https://ecode360.com/MO0769/document/753275683.pdf",
     "confidence": 1.0,
@@ -246,7 +247,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_06082026-1008",
-    "confidence": 1.0,
+    "confidence": 0.95,
     "municipality": "WESTFIELD"
   },
   {
@@ -259,7 +260,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_06082026-1008",
-    "confidence": 1.0,
+    "confidence": 0.95,
     "municipality": "WESTFIELD"
   },
   {
@@ -272,7 +273,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_06082026-1008",
-    "confidence": 1.0,
+    "confidence": 0.95,
     "municipality": "WESTFIELD"
   },
   {
@@ -285,13 +286,13 @@
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_06082026-1008",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2956",
+    "case_ref": "App. 2956",
     "applicant_type": "LLC",
     "project_desc": "Freestanding signs, canopy signs, and window signs.",
     "use_type": "retail",
@@ -304,7 +305,7 @@
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2962",
+    "case_ref": "App. 2962",
     "applicant_type": "individual",
     "project_desc": "First and second floor additions.",
     "use_type": "single-family",
@@ -317,7 +318,7 @@
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2965",
+    "case_ref": "App. 2965",
     "applicant_type": "individual",
     "project_desc": "Two story addition.",
     "use_type": "single-family",
@@ -330,7 +331,7 @@
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2969",
+    "case_ref": "App. 2969",
     "applicant_type": "LLC",
     "project_desc": "Zone map interpretation for 260 Park Street parcel.",
     "use_type": "mixed-use",
@@ -343,7 +344,7 @@
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2968",
+    "case_ref": "App. 2968",
     "applicant_type": "individual",
     "project_desc": "In-ground swimming pool, outdoor spa, fire pit, and patio.",
     "use_type": "single-family",
@@ -359,7 +360,7 @@
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2972",
+    "case_ref": "App. 2972",
     "applicant_type": "individual",
     "project_desc": "Two-story rear addition and new roof and dormers.",
     "use_type": "single-family",
@@ -374,7 +375,7 @@
   {
     "meeting_date": "2026-06-03",
     "board": "Board of Adjustment",
-    "case_ref": "2953",
+    "case_ref": "App. 2953",
     "applicant_type": "individual",
     "project_desc": "In-ground pool and detached garage.",
     "use_type": "single-family",
@@ -449,8 +450,8 @@
     "use_type": "retail",
     "action": "approved",
     "variances_mentioned": [
-      "building setback",
-      "sign setback"
+      "placement of freestanding sign due to zero foot setback",
+      "window signs not fronting a public street or parking lot"
     ],
     "source_url": "https://ecode360.com/MO0769/document/753262025.pdf",
     "confidence": 1.0,
@@ -495,50 +496,11 @@
     "case_ref": "ZBA 25-065",
     "applicant_type": "corporation",
     "project_desc": "Application for Second Westfield Senior Housing to be adjourned to a special meeting.",
-    "use_type": "senior housing",
+    "use_type": "multifamily",
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_05112026-1000",
     "confidence": 0.9,
-    "municipality": "WESTFIELD"
-  },
-  {
-    "meeting_date": "2026-05-11",
-    "board": "Board of Adjustment",
-    "case_ref": "ZBA 26-019",
-    "applicant_type": "individual",
-    "project_desc": "Request for a one-year extension to a previously memorialized resolution for a variance.",
-    "use_type": "residential",
-    "action": "approved",
-    "variances_mentioned": [],
-    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_05112026-1000",
-    "confidence": 0.95,
-    "municipality": "WESTFIELD"
-  },
-  {
-    "meeting_date": "2026-05-11",
-    "board": "Board of Adjustment",
-    "case_ref": "ZBA 26-023",
-    "applicant_type": "individual",
-    "project_desc": "Request for a one-year extension to a previously memorialized resolution for a variance.",
-    "use_type": "residential",
-    "action": "approved",
-    "variances_mentioned": [],
-    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_05112026-1000",
-    "confidence": 0.95,
-    "municipality": "WESTFIELD"
-  },
-  {
-    "meeting_date": "2026-05-11",
-    "board": "Board of Adjustment",
-    "case_ref": "ZBA 26-024",
-    "applicant_type": "corporation",
-    "project_desc": "Request for a one-year extension to a previously memorialized resolution for a variance.",
-    "use_type": "educational",
-    "action": "approved",
-    "variances_mentioned": [],
-    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_05112026-1000",
-    "confidence": 0.95,
     "municipality": "WESTFIELD"
   },
   {
@@ -612,7 +574,7 @@
     "case_ref": "App. 2955",
     "applicant_type": "corporation",
     "project_desc": "Expanding non-conforming use by adding rear screened patio.",
-    "use_type": "residential",
+    "use_type": "multifamily",
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753258773.pdf",
@@ -645,7 +607,7 @@
       "impervious coverage"
     ],
     "source_url": "https://ecode360.com/MO0769/document/753258773.pdf",
-    "confidence": 0.9,
+    "confidence": 1.0,
     "municipality": "MONTCLAIR"
   },
   {
@@ -746,12 +708,12 @@
     "board": "Planning Board",
     "case_ref": "PB 25-005",
     "applicant_type": "individual",
-    "project_desc": "Lot line adjustment between two properties to consolidate land ownership, with no proposed improvements to the existing property.",
+    "project_desc": "Lot line adjustment between two properties to consolidate land ownership, with no new structures proposed on the newly acquired land.",
     "use_type": "residential",
     "action": "heard",
     "variances_mentioned": [
       "maximum building coverage",
-      "maximum all improvements coverage",
+      "maximum all improvements",
       "side yard setback"
     ],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_04062026-988",
@@ -763,17 +725,12 @@
     "board": "Planning Board",
     "case_ref": "PB 26-001",
     "applicant_type": "LLC",
-    "project_desc": "Proposed construction of a cabana and patio on an existing residential property, with variances for building coverage and setbacks.",
-    "use_type": "residential",
-    "action": "heard",
-    "variances_mentioned": [
-      "maximum building coverage",
-      "maximum building coverage with a deck",
-      "maximum all improvements coverage",
-      "side yard setback"
-    ],
+    "project_desc": "Lot line adjustment application to merge a .414-acre portion of Lot 40.01 with existing Lot 40.01 to create a new lot.",
+    "use_type": "mixed-use",
+    "action": "approved",
+    "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_04062026-988",
-    "confidence": 0.8,
+    "confidence": 1.0,
     "municipality": "WESTFIELD"
   },
   {
@@ -837,7 +794,7 @@
     "board": "Board of Adjustment",
     "case_ref": "2949",
     "applicant_type": "individual",
-    "project_desc": "Installing an in-ground pool in the rear yard.",
+    "project_desc": "Installing an in-ground pool and related improvements.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [
@@ -878,8 +835,8 @@
     "board": "Board of Adjustment",
     "case_ref": "2958",
     "applicant_type": "individual",
-    "project_desc": "Adding side and rear additions to an existing home.",
-    "use_type": "single-family",
+    "project_desc": "Adding side and rear additions to an existing structure.",
+    "use_type": "residential",
     "action": "carried",
     "variances_mentioned": [
       "side yard setback",
@@ -894,8 +851,34 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-054",
     "applicant_type": "individual",
-    "project_desc": "Request for variance relief to construct a second-floor addition over the existing first-floor family room.",
+    "project_desc": "Variance relief to construct a second-floor addition over the existing first-floor family room.",
     "use_type": "single-family",
+    "action": "approved",
+    "variances_mentioned": [],
+    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_03092026-981",
+    "confidence": 1.0,
+    "municipality": "WESTFIELD"
+  },
+  {
+    "meeting_date": "2026-03-09",
+    "board": "Board of Adjustment",
+    "case_ref": "ZBA 25-055",
+    "applicant_type": "individual",
+    "project_desc": "Variance relief for a previously constructed retaining wall.",
+    "use_type": "residential",
+    "action": "approved",
+    "variances_mentioned": [],
+    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_03092026-981",
+    "confidence": 1.0,
+    "municipality": "WESTFIELD"
+  },
+  {
+    "meeting_date": "2026-03-09",
+    "board": "Board of Adjustment",
+    "case_ref": "ZBA 25-056",
+    "applicant_type": "individual",
+    "project_desc": "Variance relief to install a generator on the side of their dwelling.",
+    "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_03092026-981",
@@ -907,7 +890,7 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-045",
     "applicant_type": "individual",
-    "project_desc": "Request for variance relief to construct a first- and second-floor addition to an existing dwelling.",
+    "project_desc": "Variance relief to construct a first- and second-floor addition to their existing dwelling.",
     "use_type": "single-family",
     "action": "approved",
     "variances_mentioned": [],
@@ -920,12 +903,12 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-046",
     "applicant_type": "corporation",
-    "project_desc": "Request for variance relief to construct a single-family dwelling to be used as a Community Residence for the Developmentally Disabled.",
-    "use_type": "residential",
-    "action": "heard",
+    "project_desc": "Variance relief to construct a single-family dwelling, which will be used as a Community Residence for the Developmentally Disabled, on a vacant lot.",
+    "use_type": "single-family",
+    "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_03092026-981",
-    "confidence": 0.9,
+    "confidence": 1.0,
     "municipality": "WESTFIELD"
   },
   {
@@ -985,34 +968,6 @@
     "municipality": "MONTCLAIR"
   },
   {
-    "meeting_date": "2026-03-02",
-    "board": "Planning Board",
-    "case_ref": null,
-    "applicant_type": "LLC",
-    "project_desc": "Proposal for a mixed-use development including residential and commercial spaces.",
-    "use_type": "mixed-use",
-    "action": "heard",
-    "variances_mentioned": [],
-    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_03022026-979",
-    "confidence": 0.9,
-    "municipality": "WESTFIELD"
-  },
-  {
-    "meeting_date": "2026-03-02",
-    "board": "Board of Adjustment",
-    "case_ref": "ZBA 25-099",
-    "applicant_type": "individual",
-    "project_desc": "Application for a variance for a rear addition to an existing structure.",
-    "use_type": "single-family",
-    "action": "approved",
-    "variances_mentioned": [
-      "rear addition"
-    ],
-    "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_03022026-979",
-    "confidence": 0.95,
-    "municipality": "WESTFIELD"
-  },
-  {
     "meeting_date": "2026-02-18",
     "board": "Board of Adjustment",
     "case_ref": "App. 2948",
@@ -1043,7 +998,7 @@
     "board": "Board of Adjustment",
     "case_ref": "App. 2961",
     "applicant_type": "individual",
-    "project_desc": "Proposal for a one-story addition on the western fa\u00e7ade of a single-family dwelling.",
+    "project_desc": "One-story addition on the western fa\u00e7ade of a single-family dwelling.",
     "use_type": "single-family",
     "action": "approved",
     "variances_mentioned": [],
@@ -1072,7 +1027,7 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-050",
     "applicant_type": "individual",
-    "project_desc": "Application for variance relief to allow for the construction of an outdoor kitchen.",
+    "project_desc": "Variance relief to allow for the construction of an outdoor kitchen to the street side yard of an existing dwelling.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
@@ -1085,7 +1040,7 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-051",
     "applicant_type": "individual",
-    "project_desc": "Application for variance relief to allow for the construction of a front porch and a second-story addition over an existing garage.",
+    "project_desc": "Variance relief to allow for the construction of a front porch and a second-story addition over an existing garage.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
@@ -1098,7 +1053,7 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-052",
     "applicant_type": "individual",
-    "project_desc": "Application for variance relief to allow for the demolition and reconstruction of a detached two-car garage.",
+    "project_desc": "Variance relief to allow for the demolition and reconstruction of a detached two-car garage on a thru lot.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
@@ -1111,7 +1066,7 @@
     "board": "Board of Adjustment",
     "case_ref": "ZBA 25-053",
     "applicant_type": "individual",
-    "project_desc": "Application for variance relief to install an in-ground swimming pool.",
+    "project_desc": "Variance relief to install an in-ground swimming pool.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
@@ -1168,7 +1123,7 @@
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753228047.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1181,7 +1136,7 @@
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753228047.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1194,7 +1149,7 @@
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753228047.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1207,7 +1162,7 @@
     "action": "withdrawn",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753228047.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1220,7 +1175,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753228047.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1230,7 +1185,7 @@
     "applicant_type": "individual",
     "project_desc": "Variance relief to construct a patio with grill & fire pit, pergola, shed, and paver walk to the front, side, and rear of the existing dwelling.",
     "use_type": "residential",
-    "action": "carried",
+    "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_01122026-966",
     "confidence": 0.9,
@@ -1246,7 +1201,7 @@
     "action": "heard",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_01122026-966",
-    "confidence": 0.85,
+    "confidence": 0.8,
     "municipality": "WESTFIELD"
   },
   {
@@ -1259,7 +1214,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_01122026-966",
-    "confidence": 0.95,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -1272,7 +1227,7 @@
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_01122026-966",
-    "confidence": 0.95,
+    "confidence": 0.9,
     "municipality": "WESTFIELD"
   },
   {
@@ -1285,7 +1240,7 @@
     "action": "carried",
     "variances_mentioned": [],
     "source_url": "https://westfieldnj.gov/AgendaCenter/ViewFile/Minutes/_01122026-966",
-    "confidence": 0.9,
+    "confidence": 0.85,
     "municipality": "WESTFIELD"
   },
   {
@@ -1294,12 +1249,12 @@
     "case_ref": "App. 2952",
     "applicant_type": "LLC",
     "project_desc": "Physical therapy office on the ground floor with oversized signage at 629 Valley Road.",
-    "use_type": "office",
+    "use_type": "medical office",
     "action": "carried",
     "variances_mentioned": [
-      "use variance for medical office on ground floor",
-      "parking variance due to no on-site parking",
-      "variance for height of wall-mounted business signage"
+      "use variance",
+      "parking variance",
+      "variance for height of signage"
     ],
     "source_url": "https://ecode360.com/MO0769/document/753223326.pdf",
     "confidence": 0.9,
@@ -1355,7 +1310,7 @@
     "use_type": "single-family",
     "action": "approved",
     "variances_mentioned": [
-      "parking in front yard"
+      "front yard parking"
     ],
     "source_url": "https://ecode360.com/MO0769/document/753213036.pdf",
     "confidence": 1.0,
@@ -1435,7 +1390,7 @@
     "applicant_type": "individual",
     "project_desc": "Rear and side additions, including a new garage and expanded living space.",
     "use_type": "residential",
-    "action": "approved",
+    "action": "denied",
     "variances_mentioned": [
       "dwelling width",
       "side yard setback",
@@ -1451,33 +1406,18 @@
   {
     "meeting_date": "2025-09-17",
     "board": "Board of Adjustment",
-    "case_ref": "App. 2939",
-    "applicant_type": "individual",
-    "project_desc": "Generator in front yard at corner lot.",
-    "use_type": "residential",
-    "action": "approved",
-    "variances_mentioned": [],
-    "source_url": "https://ecode360.com/MO0769/document/753197144.pdf",
-    "confidence": 1.0,
-    "municipality": "MONTCLAIR"
-  },
-  {
-    "meeting_date": "2025-09-17",
-    "board": "Board of Adjustment",
     "case_ref": "App. 2934",
     "applicant_type": "individual",
-    "project_desc": "ADU, expanded garage, and deck.",
+    "project_desc": "Alterations to the existing residential property at 292 Orange Road, comprising Lots 26 and 27, which will be merged into a single 18,364-square-foot lot. The application includes three main improvements: expanding the garage, adding a deck on the south side of the house, and constructing an accessory dwelling unit (ADU) at the rear southwest corner.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [
       "bulk variances for the garage",
       "use variance for the expansion of the nonconforming two-family use",
-      "side yard variance",
-      "rear yard variance",
-      "width variance"
+      "variances for the side yard, rear yard, and width"
     ],
     "source_url": "https://ecode360.com/MO0769/document/753197144.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1485,12 +1425,12 @@
     "board": "Board of Adjustment",
     "case_ref": "App. 2938",
     "applicant_type": "individual",
-    "project_desc": "Rear dormer addition.",
+    "project_desc": "Construction of shed dormers at the rear of the dwelling to raise the rear of the building and achieve approximately six feet of clearance at the back wall, extending across the full width of the house.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753197144.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1498,12 +1438,12 @@
     "board": "Board of Adjustment",
     "case_ref": "App. 2942",
     "applicant_type": "individual",
-    "project_desc": "Rear addition.",
+    "project_desc": "Plans for a rear addition at 9 Cloverhill Place, which involves demolishing the existing one-story rear bump-out and deck and replacing it with a slightly larger addition and a smaller deck to enlarge the kitchen.",
     "use_type": "residential",
     "action": "approved",
     "variances_mentioned": [],
     "source_url": "https://ecode360.com/MO0769/document/753197144.pdf",
-    "confidence": 1.0,
+    "confidence": 0.9,
     "municipality": "MONTCLAIR"
   },
   {
@@ -1550,8 +1490,8 @@
     "board": "Board of Adjustment",
     "case_ref": "App. 2937",
     "applicant_type": "individual",
-    "project_desc": "Tennis court addition in rear yard.",
-    "use_type": "recreational",
+    "project_desc": "Construction of a tennis court addition in the rear yard.",
+    "use_type": "residential",
     "action": "heard",
     "variances_mentioned": [
       "impervious coverage"
