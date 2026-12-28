@@ -1,74 +1,74 @@
 {
   "city": "LOS ANGELES",
-  "total_permits_in_window": 256130,
-  "overall_exclusion_rate": 0.4975,
+  "total_permits_in_window": 256140,
+  "overall_exclusion_rate": 0.4979,
   "data_quality_flag": true,
   "classes": {
     "new-construction-res": {
       "coverage": "ok",
-      "n_permits": 13530,
-      "median_days": 214.5,
+      "n_permits": 13517,
+      "median_days": 214,
       "p25_days": 119,
       "p75_days": 445,
       "annual_volume": {
-        "2022": 56,
+        "2022": 8,
         "2023": 3086,
         "2024": 2955,
         "2025": 3636,
-        "2026": 3797
+        "2026": 3832
       },
-      "trend_slope_per_year": 803.2,
+      "trend_slope_per_year": 819.8,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "new-construction-com": {
       "coverage": "ok",
-      "n_permits": 2556,
-      "median_days": 187.0,
+      "n_permits": 2555,
+      "median_days": 188,
       "p25_days": 92,
-      "p75_days": 422,
+      "p75_days": 427,
       "annual_volume": {
-        "2022": 15,
+        "2022": 4,
         "2023": 613,
         "2024": 618,
         "2025": 701,
-        "2026": 609
+        "2026": 619
       },
-      "trend_slope_per_year": 127.6,
+      "trend_slope_per_year": 131.8,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "alteration-major": {
       "coverage": "ok",
-      "n_permits": 75941,
-      "median_days": 73,
+      "n_permits": 75882,
+      "median_days": 72.0,
       "p25_days": 26,
       "p75_days": 175,
       "annual_volume": {
-        "2022": 361,
-        "2023": 19168,
+        "2022": 101,
+        "2023": 19167,
         "2024": 19402,
-        "2025": 19103,
-        "2026": 17907
+        "2025": 19102,
+        "2026": 18110
       },
-      "trend_slope_per_year": 3502.7,
+      "trend_slope_per_year": 3595.3,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "alteration-minor": {
       "coverage": "ok",
-      "n_permits": 1280,
-      "median_days": 85.5,
+      "n_permits": 1281,
+      "median_days": 85,
       "p25_days": 32,
-      "p75_days": 209,
+      "p75_days": 208,
       "annual_volume": {
-        "2022": 4,
+        "2022": 2,
         "2023": 294,
         "2024": 319,
         "2025": 337,
-        "2026": 326
+        "2026": 329
       },
-      "trend_slope_per_year": 68.7,
+      "trend_slope_per_year": 69.7,
       "n_years": 5,
       "confidence_tier": "B"
     },
@@ -79,30 +79,30 @@
       "p25_days": 45,
       "p75_days": 267,
       "annual_volume": {
-        "2022": 27,
+        "2022": 9,
         "2023": 1697,
         "2024": 1674,
         "2025": 1745,
-        "2026": 1382
+        "2026": 1400
       },
-      "trend_slope_per_year": 275.8,
+      "trend_slope_per_year": 283.0,
       "n_years": 5,
       "confidence_tier": "B"
     },
     "site/civil": {
       "coverage": "ok",
-      "n_permits": 28807,
-      "median_days": 97,
+      "n_permits": 28780,
+      "median_days": 97.0,
       "p25_days": 35,
       "p75_days": 236,
       "annual_volume": {
-        "2022": 131,
+        "2022": 34,
         "2023": 6987,
         "2024": 6587,
         "2025": 7418,
-        "2026": 7684
+        "2026": 7754
       },
-      "trend_slope_per_year": 1553.7,
+      "trend_slope_per_year": 1587.1,
       "n_years": 5,
       "confidence_tier": "B"
     }
